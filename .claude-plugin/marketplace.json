@@ -11,7 +11,7 @@
     {
       "name": "dvns",
       "source": "./plugins/dvns",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Dati pubblici su spesa, entrate e territori italiani via MCP, con skill che mantengono fonte, periodo, unità e cautele.",
       "category": "data",
       "homepage": "https://www.dovevannoinostrisoldi.com/mcp"

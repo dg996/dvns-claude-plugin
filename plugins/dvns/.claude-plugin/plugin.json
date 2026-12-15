@@ -1,6 +1,6 @@
 {
   "name": "dvns",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Interroga i dati pubblici di DoveVannoINostriSoldi (SIOPE, OpenBDAP, ISTAT, INPS, MEF, ANAC, PNRR e altre fonti ufficiali) mantenendo fonte, periodo, unità e cautele.",
   "author": {
     "name": "DoveVannoINostriSoldi contributors",
@@ -17,5 +17,7 @@
     "openbdap",
     "istat",
     "mcp"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.dovevannoinostrisoldi.com/privacy"
 }

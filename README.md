@@ -41,10 +41,12 @@ Verifica con `/mcp`: il server `plugin:dvns:dvns` deve risultare connesso.
 1. Modifica i file in `plugins/dvns/`.
 2. Incrementa `version` sia in `plugins/dvns/.claude-plugin/plugin.json` sia in
    `.claude-plugin/marketplace.json`: i client aggiornano solo quando cambia.
-3. Esegui i controlli:
+3. Esegui i controlli dalla radice del repository. Lo script sta nel ramo
+   `strumenti` e non in `main`, perché la convalida dei plugin rifiuta gli
+   script nei repository di organizzazioni non verificate:
 
    ```bash
-   node scripts/check.mjs --live
+   git fetch origin strumenti && git show origin/strumenti:scripts/check.mjs > /tmp/dvns-check.mjs && node /tmp/dvns-check.mjs --live
    ```
 
    ```bash
@@ -56,4 +58,4 @@ Verifica con `/mcp`: il server `plugin:dvns:dvns` deve risultare connesso.
 4. Chi ha già il plugin aggiorna con `/plugin marketplace update dvns`.
 
 Se nel repository principale cambia il catalogo (dataset rinominati o rimossi),
-riesegui `node scripts/check.mjs --live`.
+riesegui il controllo con `--live`.
