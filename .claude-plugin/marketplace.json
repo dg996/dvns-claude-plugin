@@ -1,0 +1,20 @@
+{
+  "name": "dvns",
+  "owner": {
+    "name": "DoveVannoINostriSoldi",
+    "url": "https://www.dovevannoinostrisoldi.com"
+  },
+  "metadata": {
+    "description": "Plugin ufficiali di DoveVannoINostriSoldi per interrogare i dati pubblici sulla spesa italiana."
+  },
+  "plugins": [
+    {
+      "name": "dvns",
+      "source": "./plugins/dvns",
+      "version": "0.1.0",
+      "description": "Dati pubblici su spesa, entrate e territori italiani via MCP, con skill che mantengono fonte, periodo, unità e cautele.",
+      "category": "data",
+      "homepage": "https://www.dovevannoinostrisoldi.com/mcp"
+    }
+  ]
+}

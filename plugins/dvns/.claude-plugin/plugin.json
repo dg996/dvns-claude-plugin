@@ -1,0 +1,21 @@
+{
+  "name": "dvns",
+  "version": "0.1.0",
+  "description": "Interroga i dati pubblici di DoveVannoINostriSoldi (SIOPE, OpenBDAP, ISTAT, INPS, MEF, ANAC, PNRR e altre fonti ufficiali) mantenendo fonte, periodo, unità e cautele.",
+  "author": {
+    "name": "DoveVannoINostriSoldi contributors",
+    "url": "https://www.dovevannoinostrisoldi.com"
+  },
+  "homepage": "https://www.dovevannoinostrisoldi.com/mcp",
+  "repository": "https://github.com/dg996/dvns-claude-plugin",
+  "license": "AGPL-3.0-or-later",
+  "keywords": [
+    "spesa-pubblica",
+    "open-data",
+    "italia",
+    "siope",
+    "openbdap",
+    "istat",
+    "mcp"
+  ]
+}
