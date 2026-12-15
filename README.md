@@ -46,7 +46,7 @@ Verifica con `/mcp`: il server `plugin:dvns:dvns` deve risultare connesso.
    script nei repository di organizzazioni non verificate:
 
    ```bash
-   git fetch origin strumenti && git show origin/strumenti:scripts/check.mjs > /tmp/dvns-check.mjs && node /tmp/dvns-check.mjs --live
+   git fetch origin strumenti && git show FETCH_HEAD:scripts/check.mjs > /tmp/dvns-check.mjs && node /tmp/dvns-check.mjs --live
    ```
 
    ```bash
